@@ -1,0 +1,11 @@
+{
+  "name": "English to Spanish Flashcards",
+  "short_name": "Spanish Cards",
+  "description": "English to Spanish travel phrase flashcards that work offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e8eeed",
+  "theme_color": "#3d5a6c",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
